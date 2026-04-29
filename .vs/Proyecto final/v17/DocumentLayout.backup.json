@@ -1,0 +1,373 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\registrojuegos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\registrojuegos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\registrojuegos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\registrojuegos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\alquilerjuegos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\alquilerjuegos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|c:\\users\\user\\desktop\\winforms c#\\proyecto final 1.2\\proyecto final\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\juego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\juego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\accesodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\accesodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\alquilerjuegos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\alquilerjuegos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\reportealquileres.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\reportealquileres.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\reportealquileres.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\reportealquileres.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\recibirdatos2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\recibirdatos2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\buscarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\buscarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\buscarjuego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\buscarjuego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\buscarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\buscarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\recibirdatos1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\recibirdatos1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\registrocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\registrocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\registrocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\registrocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\buscarjuego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\buscarjuego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\proyecto final\\compra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8FED1E0-E25F-49AE-9374-1A1DB0692C2F}|Proyecto final\\Proyecto final.csproj|solutionrelative:proyecto final\\compra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegistroJuegos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\RegistroJuegos.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\RegistroJuegos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\RegistroJuegos.cs",
+              "RelativeToolTip": "Proyecto final\\RegistroJuegos.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAcwF8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T02:07:38.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AlquilerJuegos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\AlquilerJuegos.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\AlquilerJuegos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\AlquilerJuegos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Proyecto final\\AlquilerJuegos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T01:31:05.158Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegistroJuegos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\RegistroJuegos.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\RegistroJuegos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\RegistroJuegos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Proyecto final\\RegistroJuegos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T01:48:38.823Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Juego.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\Juego.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\Juego.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\Juego.cs",
+              "RelativeToolTip": "Proyecto final\\Juego.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAtwBUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T02:23:40.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\Form1.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\Form1.cs",
+              "RelativeToolTip": "Proyecto final\\Form1.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAtwCgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T17:13:58.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Registro.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\Registro.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\Registro.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\Registro.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Proyecto final\\Registro.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T18:16:16.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\Form1.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Proyecto final\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T17:09:19.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\Usuario.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\Usuario.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\Usuario.cs",
+              "RelativeToolTip": "Proyecto final\\Usuario.cs",
+              "ViewState": "AgIAABMAAAAA2DIzMzPjvzoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T17:25:05.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AccesoDatos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\AccesoDatos.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\AccesoDatos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\AccesoDatos.cs",
+              "RelativeToolTip": "Proyecto final\\AccesoDatos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T17:52:17.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReporteAlquileres.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\ReporteAlquileres.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\ReporteAlquileres.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\ReporteAlquileres.cs",
+              "RelativeToolTip": "Proyecto final\\ReporteAlquileres.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAvwDQAAAChAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T00:48:05.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RecibirDatos1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\RecibirDatos1.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\RecibirDatos1.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\RecibirDatos1.cs",
+              "RelativeToolTip": "Proyecto final\\RecibirDatos1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T01:19:01.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RecibirDatos2.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\RecibirDatos2.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\RecibirDatos2.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\RecibirDatos2.cs",
+              "RelativeToolTip": "Proyecto final\\RecibirDatos2.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T02:06:47.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReporteAlquileres.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\ReporteAlquileres.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\ReporteAlquileres.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Proyecto final 1.1 - copia\\Proyecto final\\ReporteAlquileres.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\Proyecto final 1.1 - copia\\Proyecto final\\ReporteAlquileres.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T00:47:33.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AlquilerJuegos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\AlquilerJuegos.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\AlquilerJuegos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\AlquilerJuegos.cs",
+              "RelativeToolTip": "Proyecto final\\AlquilerJuegos.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAADgv8MAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T01:53:01.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BuscarCliente.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\BuscarCliente.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\BuscarCliente.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\BuscarCliente.cs",
+              "RelativeToolTip": "Proyecto final\\BuscarCliente.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAzwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T20:50:30.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BuscarCliente.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\BuscarCliente.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\BuscarCliente.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Proyecto final 1.1 - copia\\Proyecto final\\BuscarCliente.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\Proyecto final 1.1 - copia\\Proyecto final\\BuscarCliente.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T20:49:57.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BuscarJuego.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\BuscarJuego.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\BuscarJuego.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\BuscarJuego.cs",
+              "RelativeToolTip": "Proyecto final\\BuscarJuego.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T20:44:30.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BuscarJuego.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\BuscarJuego.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\BuscarJuego.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final\\Proyecto final\\BuscarJuego.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\Proyecto final\\Proyecto final\\BuscarJuego.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T20:43:11.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Compra.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\Compra.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\Compra.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\Compra.cs",
+              "RelativeToolTip": "Proyecto final\\Compra.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwCEAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T17:08:30.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RegistroCategoria.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\RegistroCategoria.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\RegistroCategoria.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\RegistroCategoria.cs",
+              "RelativeToolTip": "Proyecto final\\RegistroCategoria.cs",
+              "ViewState": "AgIAAA4AAAAAy8zMzMwjwBQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T21:52:34.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RegistroCategoria.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\RegistroCategoria.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\RegistroCategoria.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final\\Proyecto final\\RegistroCategoria.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\Proyecto final\\Proyecto final\\RegistroCategoria.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T21:46:26.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Registro.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\Registro.cs",
+              "RelativeDocumentMoniker": "Proyecto final\\Registro.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\winforms C#\\Proyecto final 1.2\\Proyecto final\\Registro.cs",
+              "RelativeToolTip": "Proyecto final\\Registro.cs",
+              "ViewState": "AgIAABwAAAAA/v////8XwBEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T18:17:15.44Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
